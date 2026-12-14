@@ -18,11 +18,11 @@ Niet in de repo vastgelegd.
 
 ## Techniek
 
-Eén HTML-pagina met inline CSS, lettertypen Dancing Script en Comic Neue via Google Fonts. Geen build.
+Eén HTML-pagina met inline CSS, lettertypen Dancing Script en Comic Neue zelf gehost in fonts/ (sinds 14-12-2026 geen verzoek naar Google). Geen build.
 
 ## Externe diensten en namen van omgevingsvariabelen
 
-Alleen Google Fonts, plus een link naar een Google Meet-ruimte (het adres staat in index.html en is hier bewust niet herhaald). Geen omgevingsvariabelen.
+Geen externe diensten behalve een link naar een Google Meet-ruimte (het adres staat in index.html en is hier bewust niet herhaald). Geen omgevingsvariabelen.
 
 ## Hoe het live gaat
 
